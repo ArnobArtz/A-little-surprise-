@@ -165,7 +165,7 @@ function tick(){
   const line=lines.filter(l=>l.at<=now).pop();
   if(line) caption(line);
   if(now>REVEAL) $("hint").textContent="";
-  if(now<END) requestAnimationFrame(tick);
+  if(now<END-0.5) requestAnimationFrame(tick);
   else{
     if(!TEST) player.pauseVideo();
     ending();
